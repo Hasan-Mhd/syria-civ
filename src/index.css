@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cinzel", "Trajan Pro", "Palatino Linotype", Georgia, serif;
+  --font-body: "Segoe UI", system-ui, sans-serif;
+  --color-gold: #d8b24a;
+  --color-gold-dim: #8a6d23;
+  --color-ink: #0b0f14;
+  --color-panel: #121a24;
+  --color-panel2: #1a2533;
+}
+html, body, #root { height: 100%; margin: 0; overflow: hidden; }
+body { font-family: var(--font-body); color: #e7dfc8; }
+.civ-panel {
+  background: linear-gradient(180deg, rgba(26,37,51,.97), rgba(14,20,28,.97));
+  border: 1px solid #6e5618; box-shadow: 0 0 0 1px #000, inset 0 0 0 1px rgba(216,178,74,.18), 0 10px 30px rgba(0,0,0,.55);
+  border-radius: 10px;
+}
+.civ-title { font-family: var(--font-display); letter-spacing: .06em; color: var(--color-gold); }
+.civ-btn { border: 1px solid #5a4614; background: #18222e; border-radius: 8px; transition: all .15s; }
+.civ-btn:hover { border-color: var(--color-gold); background: #213042; }
+.civ-btn.active { border-color: var(--color-gold); background: linear-gradient(180deg,#3a2f12,#221b0a); color: #ffe7a0; box-shadow: inset 0 0 8px rgba(216,178,74,.35); }
+.scroll-thin::-webkit-scrollbar { width: 6px; height: 6px; }
+.scroll-thin::-webkit-scrollbar-thumb { background: #4b3c14; border-radius: 3px; }
+.flag-est { color: #f0a35b; font-size: .7em; vertical-align: super; cursor: help; }
