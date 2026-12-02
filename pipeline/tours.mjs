@@ -25,7 +25,8 @@ function heightOf(t) {
 
 // GHSL GHS-BUILT-H R2023A: average net building height (ANBH) per 100 m cell, epoch 2018, Mollweide (ESRI:54009).
 // Used for OSM footprints that carry no height / building:levels tag.
-const RM = 6371007.181;
+// ESRI:54009 is spherical Mollweide on the WGS84 semi-major axis (PROJ uses a = 6378137, not the authalic radius).
+const RM = 6378137;
 function moll(lon, lat) {
   const p = (lat * Math.PI) / 180; let t = p;
   for (let i = 0; i < 60; i++) { const d = -(2 * t + Math.sin(2 * t) - Math.PI * Math.sin(p)) / (2 + 2 * Math.cos(2 * t)); t += d; if (Math.abs(d) < 1e-12) break; }

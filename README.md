@@ -1,5 +1,7 @@
 # SyriaCiv: an interactive Civilization-style data map of Syria
 
+**Live:** https://hasan-mhd.github.io/syria-civ/
+
 A browser hex map of Syria in the style of a strategy game, built **only from published data**. No statistic in the app is hand-entered. Every population, rainfall, elevation, land-cover, hazard, facility and distance value is downloaded from a source listed below by `pipeline/build.mjs`.
 
 The game layer (terrain classes and Civ yields) consists of deterministic, documented rules applied to those inputs. They are a visual mapping, not measurements. If a source has no value for a place, the app shows "—"; it never fills in an estimate.
